@@ -1,4 +1,4 @@
-# 🎮 Games API - AWS App Runner (Referência)
+# 🎮 Games API - AWS App Runner
 
 ---
 
